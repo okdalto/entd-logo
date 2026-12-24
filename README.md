@@ -1,4 +1,4 @@
-# ENTD_LOGO
+# entd-logo
 
 Generates identity logos for ENTD (영상디자인학과) at Kookmin University, made with Processing and a GLSL shader.
 
