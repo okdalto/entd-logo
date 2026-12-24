@@ -8,7 +8,7 @@ Status: finished in 2018, kept for reference.
 
 ## What it does
 
-Every logo is a quadrilateral with rounded corners, one letter of E, N, T, D at each corner, and simplex noise blending four random colours across it. Every `setInterval` frames the shape either takes a new random form or collapses back to the centre. The panel changes speed, size and colours while it runs, and `record` writes the frames to disk.
+Every logo is a quadrilateral with rounded corners, one letter of E, N, T, D at each corner, and simplex noise blending four random colors across it. Every `setInterval` frames the shape either takes a new random form or collapses back to the center. The panel changes speed, size and colors while it runs, and `record` writes the frames to disk.
 
 ## Run
 
@@ -20,11 +20,11 @@ Every logo is a quadrilateral with rounded corners, one letter of E, N, T, D at 
 
 | Control | Range | Starts at | Effect |
 |---|---|---|---|
-| `speed` | 0.01–0.05 | 0.01 | How fast the colour noise moves |
-| `setRectSize` | 0–499 | 200 | How far the corners can spread from the centre |
+| `speed` | 0.01–0.05 | 0.01 | How fast the color noise moves |
+| `setRectSize` | 0–499 | 200 | How far the corners can spread from the center |
 | `setInterval` | 10–500 | 100 | Frames between two changes of shape |
-| `returnRate` | 0.01–1.0 | 0.1 | How quickly the shape and colours move to their next target |
-| `backgroundR`, `backgroundG`, `backgroundB` | 0–255 | 0 | Background colour |
+| `returnRate` | 0.01–1.0 | 0.1 | How quickly the shape and colors move to their next target |
+| `backgroundR`, `backgroundG`, `backgroundB` | 0–255 | 0 | Background color |
 | `textColorToggle` | on / off | on | Letters in white (on) or black (off) |
 | `setTextSize` | 0–50 | 15 | Letter size |
 | `record` | on / off | off | While on, saves every frame as a PNG to `result0/` on the desktop; the next recording goes to `result1/`, and so on |
@@ -33,8 +33,8 @@ The recording numbers start again from 0 each time the sketch starts, so move ea
 
 ## How it works
 
-`ENTD_LOGO.pde` picks the corner positions and skips shapes that fold inward. `data/frag.glsl` colours each pixel by its distance to the four corners, multiplied by the noise. The letters are SVG files in `data/`.
+`ENTD_LOGO.pde` picks the corner positions and skips shapes that fold inward. `data/frag.glsl` colors each pixel by its distance to the four corners, multiplied by the noise. The letters are SVG files in `data/`.
 
-## Licence
+## License
 
-The code is under the [MIT License](LICENSE). The noise functions in `ENTD_LOGO/data/frag.glsl` are by Ian McEwan, Ashima Arts, also MIT; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The licence covers the code, not the right to use the department's name or logo.
+The code is under the [MIT License](LICENSE). The noise functions in `ENTD_LOGO/data/frag.glsl` are by Ian McEwan, Ashima Arts, also MIT; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The license covers the code, not the right to use the department's name or logo.
